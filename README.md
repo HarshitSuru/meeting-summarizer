@@ -1,5 +1,5 @@
 # AI Meeting Summarizer  
-    - From raw transcripts to polished summaries — one app, zero hassle
+From raw transcripts to polished summaries — one app, zero hassle
 
 A simple full-stack web app to turn meeting transcripts into clear AI summaries.  
 Upload or paste text → add your own instruction → get a summary → edit → share via email.  
